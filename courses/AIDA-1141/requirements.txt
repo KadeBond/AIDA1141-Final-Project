@@ -1,0 +1,8 @@
+# Needed for the main pipeline (load_volumes.py, evaluate_methods.py, dca_exp.py)
+pandas==3.1.1
+numpy==2.5.5
+matplotlib==3.11.2
+
+# Only needed for the LSTM experiment (train_lstm.py)
+scikit-learn==1.9.1
+torch==2.15.0
