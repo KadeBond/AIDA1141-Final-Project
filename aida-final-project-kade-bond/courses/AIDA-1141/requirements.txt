@@ -1,7 +1,0 @@
-# Needed for the main pipeline (load_volume.py, evaluate_baselines.py, plot_results.py)
-pandas==3.1.1
-numpy==2.5.5
-matplotlib==3.11.2
-
-scikit-learn==1.9.1
-torch==2.15.0
