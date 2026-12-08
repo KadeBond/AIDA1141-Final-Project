@@ -2,7 +2,7 @@
 Backtest forecasting methods against actual future performance using time-based
 windows (no test month is ever used to build a forecast).
 
-Run after load_volume.py from courses/AIDA-1141/:
+Run after load_volumes.py from courses/AIDA-1141/:
     python src\\evaluate_methods.py
     python src\\evaluate_methods.py --missing-as-zero
 """

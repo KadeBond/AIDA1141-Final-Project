@@ -1,0 +1,22 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating-system and temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# Data and model files are rebuilt from the public source (see courses/AIDA-1141/data/README.md)
+courses/AIDA-1141/data/raw/
+courses/AIDA-1141/data/processed/
